@@ -1,0 +1,9 @@
+{
+  "feature_names": [
+    "diagnosis_match",
+    "mutation_match",
+    "status_open",
+    "location_proximity",
+    "phase_bonus"
+  ]
+}

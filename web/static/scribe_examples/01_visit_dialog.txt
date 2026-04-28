@@ -1,0 +1,15 @@
+Doctor: What brings you in today?
+
+Patient: I've been more short of breath walking up the stairs for about three weeks. I have COPD but this feels worse than my usual.
+
+Doctor: Any fever, chest pain, or leg swelling?
+
+Patient: No fever. No chest pain. My ankles are a bit puffy by evening.
+
+Doctor: What inhalers are you using?
+
+Patient: Albuterol rescue a few times a day, and I was on Symbicort but I ran out two weeks ago and haven't refilled.
+
+Doctor: On exam today your oxygen sat is 92% on room air, lungs have diffuse wheezes, no calf tenderness. We'll get a chest X-ray and BMP today, restart inhaled corticosteroid-LABA, give you oral steroids for five days, and have you follow up in one week or sooner if symptoms worsen.
+
+Patient: Okay, thank you.

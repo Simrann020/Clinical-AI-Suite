@@ -1,0 +1,20 @@
+PATIENT REPORT — AMBULATORY CLINIC (SYNTHETIC EXAMPLE FOR DEMO ONLY)
+
+Patient: Demo Patient (MRN redacted)
+Date of visit: 2026-04-27
+Reason for visit: Follow-up for COPD; reports increased dyspnea on exertion.
+
+SUBJECTIVE:
+Patient states shortness of breath worsened over 3 weeks, worse than baseline COPD. Denies fever, chest pain. Notes mild bilateral ankle swelling evenings. Adherence: using albuterol PRN several times daily; ran out of budesonide-formoterol (Symbicort) approximately 2 weeks ago and has not picked up refill.
+
+OBJECTIVE:
+Vitals (today): SpO2 92% on room air, afebrile.
+Physical exam: Diffuse expiratory wheezes bilaterally. No calf tenderness. No signs of DVT on limited exam.
+
+ASSESSMENT / IMPRESSION:
+COPD with acute exacerbation, likely related to interrupted controller therapy and ongoing bronchospasm.
+
+PLAN DISCUSSED:
+Chest imaging and basic metabolic panel ordered today. Controller therapy to be restarted. Short course oral corticosteroids discussed. Return precautions reviewed. Follow-up in one week or sooner if symptoms worsen.
+
+This narrative is synthetic and for software demonstration only. Not a real medical record.
